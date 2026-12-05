@@ -1,0 +1,42 @@
+# Сборка
+/build/
+/app/build/
+/wear/build/
+/core/**/build/
+.gradle/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Ключи и подписи — никогда не публикуем
+*.jks
+*.keystore
+*.key
+local.properties
+keystore.properties
+/app/release/
+
+# Секреты и конфиги
+*.pem
+*secret*
+.env
+.rustore/
+
+# Идея и IDE
+.idea/
+*.iml
+.vscode/
+
+# Системное
+.DS_Store
+Thumbs.db
+*.log
+
+# Дампы памяти и видео с экрана — не исходники
+*.hprof
+*.mp4
+*.mov
+*.avi

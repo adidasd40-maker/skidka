@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Тёмная тема: фон окна совпадает с фоном приложения, чтобы не было
+         белой вспышки при переходах между экранами. -->
+    <color name="mk_window_background">#FF060606</color>
+    <color name="widget_text">#FFF5F5F7</color>
+    <color name="widget_text_muted">#FF8B8B93</color>
+    <color name="widget_accent">#FF65A5FF</color>
+    <color name="ic_launcher_bg">#FFF1F3F7</color>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Монохромный вариант иконки для тематических значков Android 13+. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,38 L62,38 A6,6 0 0 1 68,44 L68,56 L24,56 A8,8 0 0 1 16,48 L16,44 A6,6 0 0 1 22,38 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M68,46 L86,46 A6,6 0 0 1 92,52 L92,62 A8,8 0 0 1 84,70 L68,70 Z" />
+    <group>
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M34,60 L36,74 L60,74 L62,60 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M66,60 L68,74 L70,60 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M74,60 L76,74 L78,60 Z" />
+    </group>
+</vector>

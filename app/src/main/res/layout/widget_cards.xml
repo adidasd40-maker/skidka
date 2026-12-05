@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_background"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:id="@+id/widget_row_1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <ImageView
+            android:id="@+id/widget_slot_0"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_row_2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <ImageView
+            android:id="@+id/widget_slot_5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_6"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_7"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_8"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_9"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_row_3"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <ImageView
+            android:id="@+id/widget_slot_10"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_11"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_12"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_13"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_14"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_row_4"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <ImageView
+            android:id="@+id/widget_slot_15"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_16"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_17"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_18"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_19"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_row_5"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <ImageView
+            android:id="@+id/widget_slot_20"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_21"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_22"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_23"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+        <ImageView
+            android:id="@+id/widget_slot_24"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Карта" />
+
+    </LinearLayout>
+
+</LinearLayout>

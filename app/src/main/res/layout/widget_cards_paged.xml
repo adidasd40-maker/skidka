@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Виджет-сетка со страницами: сетка карт и строка навигации внизу. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_paged_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_background"
+    android:padding="10dp">
+
+    <include layout="@layout/widget_cards_grid" />
+
+    <LinearLayout
+        android:id="@+id/widget_pager_bar"
+        android:layout_width="match_parent"
+        android:layout_height="26dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:baselineAligned="false">
+
+        <ImageView
+            android:id="@+id/widget_prev"
+            android:layout_width="34dp"
+            android:layout_height="26dp"
+            android:background="@drawable/widget_pager_button"
+            android:padding="7dp"
+            android:src="@drawable/widget_chevron_left"
+            android:contentDescription="Предыдущие карты" />
+
+        <TextView
+            android:id="@+id/widget_page_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="1 / 1"
+            android:textColor="#B3FFFFFF"
+            android:textSize="11sp" />
+
+        <ImageView
+            android:id="@+id/widget_next"
+            android:layout_width="34dp"
+            android:layout_height="26dp"
+            android:background="@drawable/widget_pager_button"
+            android:padding="7dp"
+            android:src="@drawable/widget_chevron"
+            android:contentDescription="Следующие карты" />
+
+    </LinearLayout>
+
+</LinearLayout>

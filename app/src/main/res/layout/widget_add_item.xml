@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_add_root"
+    android:layout_width="match_parent"
+    android:layout_height="74dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/widget_add_image"
+        android:layout_width="match_parent"
+        android:layout_height="74dp"
+        android:scaleType="fitXY"
+        android:contentDescription="Добавить карту" />
+
+</FrameLayout>

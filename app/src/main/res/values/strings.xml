@@ -1,0 +1,8 @@
+﻿<resources>
+    <string name="app_name">СкидКа</string>
+    <string name="developer_name">БЕРЁЗА</string>
+    <string name="widget_description">Карты для кассы: тап открывает код</string>
+    <string name="widget_description_favorites">Избранные карты</string>
+    <string name="widget_paged_description">Карты со страницами</string>
+    <string name="widget_list_description">Прокручиваемый список карт с обложками</string>
+</resources>

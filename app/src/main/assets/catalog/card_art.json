@@ -1,0 +1,4130 @@
+{
+"version": 1,
+"updated": "2026-11-11",
+"count": 931,
+"items": [
+{
+"store": "1000 Мелочей",
+"key": "1000мелочеи",
+"file": "cards/1000_melochey__1.webp",
+"variant": 1,
+"aspect": 3.495
+},
+{
+"store": "1000иОднаСумка",
+"key": "1000иоднасумка",
+"file": "cards/1000iodnasumka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "1000иОднаТуфелька",
+"key": "1000иоднатуфелька",
+"file": "cards/1000iodnatufelka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "1001 Сумка",
+"key": "1001сумка",
+"file": "cards/1001_sumka__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "1001Тур",
+"key": "1001тур",
+"file": "cards/1001tur__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "220Вольт",
+"key": "220вольт",
+"file": "cards/220volt__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "34play",
+"key": "34play",
+"file": "cards/34play__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "36.6",
+"key": "366",
+"file": "cards/36_6__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "36.7Аптека",
+"key": "367аптека",
+"file": "cards/367apteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "5 asec",
+"key": "5asec",
+"file": "cards/5asec__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "5 Карманов",
+"key": "5карманов",
+"file": "cards/5karmanov__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "5 Сезонов",
+"key": "5сезонов",
+"file": "cards/5sezonov__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "585 Золотой",
+"key": "585золотои",
+"file": "cards/585_zolotoy__1.webp",
+"variant": 1,
+"aspect": 1.589
+},
+{
+"store": "585Gold",
+"key": "585gold",
+"file": "cards/585gold__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "7Я СемьЯ",
+"key": "7ясемья",
+"file": "cards/7yasemya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Adamas",
+"key": "adamas",
+"file": "cards/adamas__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "AirBaltic",
+"key": "airbaltic",
+"file": "cards/airbaltic__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "AutoALL",
+"key": "autoall",
+"file": "cards/card37icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "AvtoALL",
+"key": "avtoall",
+"file": "cards/avtoall__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Baon",
+"key": "baon",
+"file": "cards/baon__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "befree",
+"key": "befree",
+"file": "cards/befree__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Belle You",
+"key": "belleyou",
+"file": "cards/belle_you__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Belwest",
+"key": "belwest",
+"file": "cards/belwest__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Benartti",
+"key": "benartti",
+"file": "cards/benartti__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Billa",
+"key": "billa",
+"file": "cards/billa__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Burger King",
+"key": "burgerking",
+"file": "cards/burger_king__1.webp",
+"variant": 1,
+"aspect": 1.569
+},
+{
+"store": "Calzedonia",
+"key": "calzedonia",
+"file": "cards/calzedonia__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Cofix",
+"key": "cofix",
+"file": "cards/cofix__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Crockid",
+"key": "crockid",
+"file": "cards/crockid__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "CS Foods",
+"key": "csfoods",
+"file": "cards/cs_foods__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "CSfood",
+"key": "csfood",
+"file": "cards/card78icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "DaisyKnit",
+"key": "daisyknit",
+"file": "cards/card66icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Decathlon",
+"key": "decathlon",
+"file": "cards/decathlon__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "DNS",
+"key": "dns",
+"file": "cards/dns__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "DonorSearch",
+"key": "donorsearch",
+"file": "cards/card119icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Dress Code",
+"key": "dresscode",
+"file": "cards/dress_code__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Drinx",
+"key": "drinx",
+"file": "cards/drinx__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Drinx Club",
+"key": "drinxclub",
+"file": "cards/card108icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Drive2.ru",
+"key": "drive2ru",
+"file": "cards/drive2_ru__1.webp",
+"variant": 1,
+"aspect": 1.6
+},
+{
+"store": "Ecco",
+"key": "ecco",
+"file": "cards/card14icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Ekonika",
+"key": "ekonika",
+"file": "cards/card32icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Erborian",
+"key": "erborian",
+"file": "cards/card47icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Finn Flare",
+"key": "finnflare",
+"file": "cards/finnflare__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Fix Price",
+"key": "fixprice",
+"file": "cards/card2icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Flossy",
+"key": "flossy",
+"file": "cards/flossy__1.webp",
+"variant": 1,
+"aspect": 1.589
+},
+{
+"store": "Fun Day",
+"key": "funday",
+"file": "cards/card111icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "G-Energy",
+"key": "genergy",
+"file": "cards/card91icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "G-Family",
+"key": "gfamily",
+"file": "cards/g_family__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Gaga games",
+"key": "gagagames",
+"file": "cards/gaga_games__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Gloria Jeans",
+"key": "gloriajeans",
+"file": "cards/card71icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Grow Food",
+"key": "growfood",
+"file": "cards/card73icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Gulliver",
+"key": "gulliver",
+"file": "cards/card63icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Henderson",
+"key": "henderson",
+"file": "cards/henderson__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Hiker",
+"key": "hiker",
+"file": "cards/hiker__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Hobby Games",
+"key": "hobbygames",
+"file": "cards/hobby_games__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Hoff",
+"key": "hoff",
+"file": "cards/hoff__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Huawei",
+"key": "huawei",
+"file": "cards/card102icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "iamflossy",
+"key": "iamflossy",
+"file": "cards/card148icon__1.webp",
+"variant": 1,
+"aspect": 1.59
+},
+{
+"store": "iCover",
+"key": "icover",
+"file": "cards/card123icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "iG-Store",
+"key": "igstore",
+"file": "cards/card35icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Ikea",
+"key": "ikea",
+"file": "cards/ikea__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Incity",
+"key": "incity",
+"file": "cards/incity__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Intimissimi",
+"key": "intimissimi",
+"file": "cards/intimissimi__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "intimShop",
+"key": "intimshop",
+"file": "cards/card36icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Kari",
+"key": "kari",
+"file": "cards/card13icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Kassir.ru",
+"key": "kassirru",
+"file": "cards/card96icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Kid Rocks",
+"key": "kidrocks",
+"file": "cards/card117icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Killfish",
+"key": "killfish",
+"file": "cards/killfish__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Lamoda",
+"key": "lamoda",
+"file": "cards/card84icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Leap",
+"key": "leap",
+"file": "cards/leap__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Leard",
+"key": "leard",
+"file": "cards/card33icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "LEGO",
+"key": "lego",
+"file": "cards/card113icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "LeroyMerlin",
+"key": "leroymerlin",
+"file": "cards/leroymerlin__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Levi's",
+"key": "levis",
+"file": "cards/card41icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Love Republic",
+"key": "loverepublic",
+"file": "cards/loverepublic__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Mario Berlucci",
+"key": "marioberlucci",
+"file": "cards/card100icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Marks & Spencer",
+"key": "marksspencer",
+"file": "cards/marks_spencer__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Mascotte",
+"key": "mascotte",
+"file": "cards/mascotte__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Master Club Store",
+"key": "masterclubstore",
+"file": "cards/card136icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Medi",
+"key": "medi",
+"file": "cards/card82icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "METRO",
+"key": "metro",
+"file": "cards/card11icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Miuz Diamonds",
+"key": "miuzdiamonds",
+"file": "cards/card29icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Modis",
+"key": "modis",
+"file": "cards/modis__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Monro",
+"key": "monro",
+"file": "cards/card141icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Nike",
+"key": "nike",
+"file": "cards/card131icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "O'STIN",
+"key": "ostin",
+"file": "cards/card92icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "OBI",
+"key": "obi",
+"file": "cards/obi__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Oldi",
+"key": "oldi",
+"file": "cards/oldi__1.webp",
+"variant": 1,
+"aspect": 1.569
+},
+{
+"store": "Paloma Family",
+"key": "palomafamily",
+"file": "cards/card107icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Parfum Leader",
+"key": "parfumleader",
+"file": "cards/card140icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Paris Nail",
+"key": "parisnail",
+"file": "cards/card132icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Pink Rabbit",
+"key": "pinkrabbit",
+"file": "cards/card44icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Pink Rabiit",
+"key": "pinkrabiit",
+"file": "cards/pink_rabiit__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Rakamakafit",
+"key": "rakamakafit",
+"file": "cards/card62icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Ralf Ringer",
+"key": "ralfringer",
+"file": "cards/card57icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "REDMOND",
+"key": "redmond",
+"file": "cards/card59icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Rendez-Vous",
+"key": "rendezvous",
+"file": "cards/card25icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Respect",
+"key": "respect",
+"file": "cards/card51icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Respect Yourself",
+"key": "respectyourself",
+"file": "cards/respect_yourself__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "restore:",
+"key": "restore",
+"file": "cards/card150icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Riker",
+"key": "riker",
+"file": "cards/card34icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Rookie",
+"key": "rookie",
+"file": "cards/card129icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Rostic's",
+"key": "rostics",
+"file": "cards/rostics__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "S7 Airlines",
+"key": "s7airlines",
+"file": "cards/s7_airlines__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Samsung",
+"key": "samsung",
+"file": "cards/card85icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Sela",
+"key": "sela",
+"file": "cards/card18icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Selgros",
+"key": "selgros",
+"file": "cards/selgros__1.webp",
+"variant": 1,
+"aspect": 1.565
+},
+{
+"store": "Shell",
+"key": "shell",
+"file": "cards/shell__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Simple Wine",
+"key": "simplewine",
+"file": "cards/card67icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Sneaker Box",
+"key": "sneakerbox",
+"file": "cards/card99icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "SOKOLOV",
+"key": "sokolov",
+"file": "cards/card39icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "SOLOSTYLE",
+"key": "solostyle",
+"file": "cards/card40icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Sony",
+"key": "sony",
+"file": "cards/sony__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Sony Centre",
+"key": "sonycentre",
+"file": "cards/card80icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Spar",
+"key": "spar",
+"file": "cards/spar__1.webp",
+"variant": 1,
+"aspect": 1.371
+},
+{
+"store": "Stockmann",
+"key": "stockmann",
+"file": "cards/stockmann__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Subway",
+"key": "subway",
+"file": "cards/subway__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Sunlight",
+"key": "sunlight",
+"file": "cards/card30icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Surf Coffee",
+"key": "surfcoffee",
+"file": "cards/surf_coffee__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Teana",
+"key": "teana",
+"file": "cards/card143icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Tefal",
+"key": "tefal",
+"file": "cards/card64icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Terranova",
+"key": "terranova",
+"file": "cards/terranova__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "TERVOLINA",
+"key": "tervolina",
+"file": "cards/card110icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Togas",
+"key": "togas",
+"file": "cards/card38icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Tom Tailor",
+"key": "tomtailor",
+"file": "cards/tom_tailor__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Toto Group",
+"key": "totogroup",
+"file": "cards/toto_group__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "United Colors of Benetton",
+"key": "unitedcolorsofbenetton",
+"file": "cards/card149icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "UNOde50",
+"key": "unode50",
+"file": "cards/card86icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Urban Vibes",
+"key": "urbanvibes",
+"file": "cards/card68icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Utair",
+"key": "utair",
+"file": "cards/utair__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "VEDMA",
+"key": "vedma",
+"file": "cards/card147icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "X5 Клуб",
+"key": "x5клуб",
+"file": "cards/x5_klub__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Xiaomi",
+"key": "xiaomi",
+"file": "cards/card97icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Zarina",
+"key": "zarina",
+"file": "cards/card77icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Zenden",
+"key": "zenden",
+"file": "cards/card31icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Аа",
+"key": "аа",
+"file": "cards/aa__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АБК",
+"key": "абк",
+"file": "cards/abk__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Абсолют",
+"key": "абсолют",
+"file": "cards/absolyut__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АвиценнаФарма",
+"key": "авиценнафарма",
+"file": "cards/avitsennafarma__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Авоська",
+"key": "авоська",
+"file": "cards/avoska__1.webp",
+"variant": 1,
+"aspect": 1.565
+},
+{
+"store": "АВСЭлектро",
+"key": "авсэлектро",
+"file": "cards/avselektro__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Авто Кореец",
+"key": "автокореец",
+"file": "cards/avtokoreets__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Авто Суши",
+"key": "автосуши",
+"file": "cards/avtosushi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Авто49",
+"key": "авто49",
+"file": "cards/avto49__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АвтоЛайн",
+"key": "автолайн",
+"file": "cards/avtolayn__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Автомаг",
+"key": "автомаг",
+"file": "cards/avtomag__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Автомат",
+"key": "автомат",
+"file": "cards/card138icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "АвтоМикс",
+"key": "автомикс",
+"file": "cards/avtomiks__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АвтоМир",
+"key": "автомир",
+"file": "cards/avtomir__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Агат",
+"key": "агат",
+"file": "cards/agat__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Агрокомплекс",
+"key": "агрокомплекс",
+"file": "cards/agrokompleks__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "АдмиралЪ",
+"key": "адмиралъ",
+"file": "cards/admiral__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Азбука Вкуса",
+"key": "азбукавкуса",
+"file": "cards/azbukavkusa__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Азбука Красоты",
+"key": "азбукакрасоты",
+"file": "cards/azbukakrasoty__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аист",
+"key": "аист",
+"file": "cards/aist__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Айболит",
+"key": "айболит",
+"file": "cards/aybolit__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Айкрафт",
+"key": "айкрафт",
+"file": "cards/aykraft__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Академия",
+"key": "академия",
+"file": "cards/akademiya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Академия Медцентр",
+"key": "академиямедцентр",
+"file": "cards/akademiyamedtsentr__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Академия Плюс",
+"key": "академияплюс",
+"file": "cards/akademiyaplyus__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Акварель",
+"key": "акварель",
+"file": "cards/akvarel__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аквафор",
+"key": "аквафор",
+"file": "cards/akvafor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аксиома",
+"key": "аксиома",
+"file": "cards/aksioma__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аксон",
+"key": "аксон",
+"file": "cards/akson__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алекс Вилл",
+"key": "алексвилл",
+"file": "cards/aleksvill__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алендвик",
+"key": "алендвик",
+"file": "cards/alendvik__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алеф",
+"key": "алеф",
+"file": "cards/alef__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алкобренд",
+"key": "алкобренд",
+"file": "cards/alkobrend__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АлкоМир",
+"key": "алкомир",
+"file": "cards/alkomir__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алло Мама",
+"key": "алломама",
+"file": "cards/allomama__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алмаз",
+"key": "алмаз",
+"file": "cards/almaz__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алмаз-Холдинг",
+"key": "алмазхолдинг",
+"file": "cards/almazkholding__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алпари",
+"key": "алпари",
+"file": "cards/alpari__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алтын Золото",
+"key": "алтынзолото",
+"file": "cards/altynzoloto__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алфавит",
+"key": "алфавит",
+"file": "cards/alfavit__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АльпИндустрия",
+"key": "альпиндустрия",
+"file": "cards/alpindustriya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Алёнка",
+"key": "аленка",
+"file": "cards/alenka__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Амиталь",
+"key": "амиталь",
+"file": "cards/amital__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ангел",
+"key": "ангел",
+"file": "cards/angel__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Андреич",
+"key": "андреич",
+"file": "cards/andreich__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Анстер",
+"key": "анстер",
+"file": "cards/anster__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АнтоновДвор",
+"key": "антоновдвор",
+"file": "cards/antonovdvor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Апельсин",
+"key": "апельсин",
+"file": "cards/apelsin__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Апрель",
+"key": "апрель",
+"file": "cards/aprel__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека 36.6",
+"key": "аптека366",
+"file": "cards/apteka366__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека N1",
+"key": "аптекаn1",
+"file": "cards/aptekan1__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Алоэ",
+"key": "аптекаалоэ",
+"file": "cards/aptekaaloe__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Вита",
+"key": "аптекавита",
+"file": "cards/aptekavita__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Витаминка",
+"key": "аптекавитаминка",
+"file": "cards/aptekavitaminka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Живика",
+"key": "аптекаживика",
+"file": "cards/aptekazhivika__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Здоров.ру",
+"key": "аптеказдоровру",
+"file": "cards/aptekazdorovru__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Невис",
+"key": "аптеканевис",
+"file": "cards/aptekanevis__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека НО",
+"key": "аптекано",
+"file": "cards/card24icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Аптека от Склада",
+"key": "аптекаотсклада",
+"file": "cards/aptekaotsklada__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Радуга",
+"key": "аптекарадуга",
+"file": "cards/aptekaraduga__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека Трика",
+"key": "аптекатрика",
+"file": "cards/aptekatrika__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптека25.рф",
+"key": "аптека25рф",
+"file": "cards/apteka25rf__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптеки Сакура",
+"key": "аптекисакура",
+"file": "cards/aptekisakura__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АптекиПлюс",
+"key": "аптекиплюс",
+"file": "cards/aptekiplyus__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптечество",
+"key": "аптечество",
+"file": "cards/aptechestvo__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аптечный Кошелёк",
+"key": "аптечныикошелек",
+"file": "cards/aptechnyy_koshelek__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Арбор Мунди",
+"key": "арбормунди",
+"file": "cards/arbormundi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ароматный Мир",
+"key": "ароматныимир",
+"file": "cards/aromatnyy_mir__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Арсенал+",
+"key": "арсенал",
+"file": "cards/arsenal__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Артис",
+"key": "артис",
+"file": "cards/artis__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АртКвартал",
+"key": "артквартал",
+"file": "cards/artkvartal__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АртПакет",
+"key": "артпакет",
+"file": "cards/artpaket__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Архитектор Красоты",
+"key": "архитекторкрасоты",
+"file": "cards/arkhitektorkrasoty__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Аскона",
+"key": "аскона",
+"file": "cards/askona__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Асна",
+"key": "асна",
+"file": "cards/asna__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ассорти Идей",
+"key": "ассортиидей",
+"file": "cards/assortiidey__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ассоциация Независимых Аптек Урала",
+"key": "ассоциациянезависимыхаптекурала",
+"file": "cards/assotsiatsiyanezavisimykhaptekurala__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Атолл",
+"key": "атолл",
+"file": "cards/atoll__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "АудиоМания",
+"key": "аудиомания",
+"file": "cards/audiomaniya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ашан",
+"key": "ашан",
+"file": "cards/ashan__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Аэрофлот",
+"key": "аэрофлот",
+"file": "cards/aeroflot__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Багира",
+"key": "багира",
+"file": "cards/bagira__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Байрам",
+"key": "байрам",
+"file": "cards/bayram__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Балуем Своих",
+"key": "балуемсвоих",
+"file": "cards/baluemsvoikh__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Барбос",
+"key": "барбос",
+"file": "cards/barbos__1.webp",
+"variant": 1,
+"aspect": 1.614
+},
+{
+"store": "Барс",
+"key": "барс",
+"file": "cards/bars__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "БауМаркет",
+"key": "баумаркет",
+"file": "cards/baumarket__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "БауЦентр",
+"key": "бауцентр",
+"file": "cards/bautsentr__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бахетле",
+"key": "бахетле",
+"file": "cards/bakhetle__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "БашНефть",
+"key": "башнефть",
+"file": "cards/bashneft__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бегемаг",
+"key": "бегемаг",
+"file": "cards/begemag__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бегемот",
+"key": "бегемот",
+"file": "cards/begemot__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Белая Аптека",
+"key": "белаяаптека",
+"file": "cards/belayaapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Белорусские Продукты",
+"key": "белорусскиепродукты",
+"file": "cards/belorusskieprodukty__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Белый Ветер",
+"key": "белыйветер",
+"file": "cards/belyyveter__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бельетаж",
+"key": "бельетаж",
+"file": "cards/beletazh__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Берег",
+"key": "берег",
+"file": "cards/bereg__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бережная Аптека",
+"key": "бережнаяаптека",
+"file": "cards/berezhnayaapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Берёзка",
+"key": "березка",
+"file": "cards/berezka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бетховен",
+"key": "бетховен",
+"file": "cards/bethoven__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Би-Би",
+"key": "биби",
+"file": "cards/bibi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Библио-Глобус",
+"key": "библиоглобус",
+"file": "cards/biblioglobus__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бигам",
+"key": "бигам",
+"file": "cards/bigam__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бир Мир",
+"key": "бирмир",
+"file": "cards/birmir__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Биржа Вкусов",
+"key": "биржавкусов",
+"file": "cards/birzha_vkusov__1.webp",
+"variant": 1,
+"aspect": 1.575
+},
+{
+"store": "БК",
+"key": "бк",
+"file": "cards/bk__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "БлокПост",
+"key": "блокпост",
+"file": "cards/blokpost__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бонус",
+"key": "бонус",
+"file": "cards/bonus__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бочка",
+"key": "бочка",
+"file": "cards/bochka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бочковое",
+"key": "бочковое",
+"file": "cards/bochkovoe__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бриз",
+"key": "бриз",
+"file": "cards/briz__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бристоль",
+"key": "бристоль",
+"file": "cards/bristol__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Бронницкий",
+"key": "бронницкий",
+"file": "cards/bronnitskiy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бронницкий Ювелир",
+"key": "бронницкииювелир",
+"file": "cards/bronnickiy_yuvelir__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "БубльГум",
+"key": "бубльгум",
+"file": "cards/bublgum__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Буду Мамой",
+"key": "будумамой",
+"file": "cards/budumamoy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Будь Здоров!",
+"key": "будьздоров",
+"file": "cards/budzdorov__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Буквоед",
+"key": "буквоед",
+"file": "cards/bukvoed__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Буше",
+"key": "буше",
+"file": "cards/bushe__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Быстроном",
+"key": "быстроном",
+"file": "cards/bystronom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бюрократ",
+"key": "бюрократ",
+"file": "cards/byurokrat__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Бюстье",
+"key": "бюстье",
+"file": "cards/byuste__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "В городе N",
+"key": "вгородеn",
+"file": "cards/vgoroden__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вабисаби",
+"key": "вабисаби",
+"file": "cards/vabisabi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вагон Игрушек",
+"key": "вагонигрушек",
+"file": "cards/vagonigrushek__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вака",
+"key": "вака",
+"file": "cards/vaka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ваш Доктор",
+"key": "вашдоктор",
+"file": "cards/vashdoktor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ваш Дом",
+"key": "вашдом",
+"file": "cards/vashdom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ваш Дом Стройматериалы",
+"key": "вашдомстройматериалы",
+"file": "cards/vashdomstroymaterialy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ваше Золото",
+"key": "вашезолото",
+"file": "cards/vashezoloto__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вектор",
+"key": "вектор",
+"file": "cards/vektor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Велес",
+"key": "велес",
+"file": "cards/veles__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ВелоДрайв",
+"key": "велодрайв",
+"file": "cards/velodrayv__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Верный",
+"key": "верный",
+"file": "cards/card28icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Вестер",
+"key": "вестер",
+"file": "cards/vester__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Весёлая Затея",
+"key": "веселаязатея",
+"file": "cards/veselayazateya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ветна",
+"key": "ветна",
+"file": "cards/vetna__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Виктория",
+"key": "виктория",
+"file": "cards/viktoriya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вимос",
+"key": "вимос",
+"file": "cards/vimos__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Винлаб",
+"key": "винлаб",
+"file": "cards/card103icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Винная карта",
+"key": "виннаякарта",
+"file": "cards/card20icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Вино И Бочка",
+"key": "виноибочка",
+"file": "cards/vinoibochka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Виноград",
+"key": "виноград",
+"file": "cards/vinograd__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Виномания",
+"key": "виномания",
+"file": "cards/vinomaniya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вираж Бонус",
+"key": "виражбонус",
+"file": "cards/virazhbonus__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вита",
+"key": "вита",
+"file": "cards/vita__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Витаминка",
+"key": "витаминка",
+"file": "cards/vitaminka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ВкусВилл",
+"key": "вкусвилл",
+"file": "cards/card43icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "ВкусоМания",
+"key": "вкусомания",
+"file": "cards/vkusomaniya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Власта",
+"key": "власта",
+"file": "cards/vlasta__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вместе",
+"key": "вместе",
+"file": "cards/vmeste__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ВоблаBeer",
+"key": "воблаbeer",
+"file": "cards/voblabeer__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Водолей",
+"key": "водолей",
+"file": "cards/vodoley__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Водопад",
+"key": "водопад",
+"file": "cards/vodopad__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Волгоградский Мясокомбинат",
+"key": "волгоградскиймясокомбинат",
+"file": "cards/volgogradskiymyasokombinat__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Волгорост",
+"key": "волгорост",
+"file": "cards/volgorost__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Волгофарм",
+"key": "волгофарм",
+"file": "cards/volgofarm__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Волна",
+"key": "волна",
+"file": "cards/volna__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вотоня",
+"key": "вотоня",
+"file": "cards/votonya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ВСК",
+"key": "вск",
+"file": "cards/card133icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Всё Для Дома",
+"key": "вседлядома",
+"file": "cards/vsedlyadoma__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Всё лучшее",
+"key": "вселучшее",
+"file": "cards/card139icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Выгода",
+"key": "выгода",
+"file": "cards/vygoda__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Вятка ЦУМ",
+"key": "вяткацум",
+"file": "cards/vyatkatsum__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Газпромнефть",
+"key": "газпромнефть",
+"file": "cards/gazpromneft__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Галактика",
+"key": "галактика",
+"file": "cards/galaktika__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Галамарт",
+"key": "галамарт",
+"file": "cards/card128icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Гараж",
+"key": "гараж",
+"file": "cards/garazh__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гараж Тулс",
+"key": "гаражтулс",
+"file": "cards/garazhtuls__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гастроном N1",
+"key": "гастрономn1",
+"file": "cards/gastronomn1__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гастроном Стандарт",
+"key": "гастрономстандарт",
+"file": "cards/gastronomstandart__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ГастрономЪ",
+"key": "гастрономъ",
+"file": "cards/gastronom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гексал",
+"key": "гексал",
+"file": "cards/geksal__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гемотест",
+"key": "гемотест",
+"file": "cards/gemotest__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гемохелп",
+"key": "гемохелп",
+"file": "cards/gemokhelp__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ГиперАвто",
+"key": "гиперавто",
+"file": "cards/giperavto__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ГлавМаг",
+"key": "главмаг",
+"file": "cards/glavmag__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Глобус",
+"key": "глобус",
+"file": "cards/globus__1.webp",
+"variant": 1,
+"aspect": 1.565
+},
+{
+"store": "Глобус Гурмэ",
+"key": "глобусгурмэ",
+"file": "cards/globusgurme__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Глория Джинс",
+"key": "глорияджинс",
+"file": "cards/gloriyadzhins__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Горздрав",
+"key": "горздрав",
+"file": "cards/card112icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Горилка",
+"key": "горилка",
+"file": "cards/gorilka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Город Мастеров",
+"key": "городмастеров",
+"file": "cards/gorodmasterov__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Город Товаров",
+"key": "городтоваров",
+"file": "cards/gorodtovarov__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Городская Аптека",
+"key": "городскаяаптека",
+"file": "cards/gorodskayaapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Городские Социальные Аптеки",
+"key": "городскиесоциальныеаптеки",
+"file": "cards/gorodskiesotsialnyeapteki__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Горожанка",
+"key": "горожанка",
+"file": "cards/gorozhanka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ГосАптека",
+"key": "госаптека",
+"file": "cards/gosapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гостиный Двор",
+"key": "гостиныйдвор",
+"file": "cards/gostinyydvor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Градусы",
+"key": "градусы",
+"file": "cards/gradusy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Графит",
+"key": "графит",
+"file": "cards/grafit__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ГринВилль",
+"key": "гринвилль",
+"file": "cards/grinvill__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ГринКарта",
+"key": "гринкарта",
+"file": "cards/grinkarta__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гринн",
+"key": "гринн",
+"file": "cards/grinn__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гроздь",
+"key": "гроздь",
+"file": "cards/grozd__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Гросеров Для Семьи",
+"key": "гросеровдлясемьи",
+"file": "cards/groserovdlyasemi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Да Здоров Аптека",
+"key": "даздороваптека",
+"file": "cards/dazdorovapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Данди",
+"key": "данди",
+"file": "cards/dandi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дарвин",
+"key": "дарвин",
+"file": "cards/darvin__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дачник",
+"key": "дачник",
+"file": "cards/dachnik__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Движок",
+"key": "движок",
+"file": "cards/dvizhok__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дворик",
+"key": "дворик",
+"file": "cards/dvorik__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Демчужина",
+"key": "демчужина",
+"file": "cards/demchuzhina__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Деревня Соловьи",
+"key": "деревнясоловьи",
+"file": "cards/derevnyasolovi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Держава",
+"key": "держава",
+"file": "cards/derzhava__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Десяточка",
+"key": "десяточка",
+"file": "cards/desyatochka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дети",
+"key": "дети",
+"file": "cards/deti__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Детки",
+"key": "детки",
+"file": "cards/detki__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Детский Мир",
+"key": "детскиимир",
+"file": "cards/detskiy_mir__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Детский парк",
+"key": "детскийпарк",
+"file": "cards/detskiypark__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дефиле",
+"key": "дефиле",
+"file": "cards/defile__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Дешёвая Аптека Вита",
+"key": "дешеваяаптекавита",
+"file": "cards/deshevayaaptekavita__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Джапан ДВ",
+"key": "джапандв",
+"file": "cards/dzhapandv__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Диалайн",
+"key": "диалайн",
+"file": "cards/dialayn__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Диана",
+"key": "диана",
+"file": "cards/diana__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Диван-Сарай",
+"key": "дивансарай",
+"file": "cards/divansaray__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дикая Орхидея",
+"key": "дикаяорхидея",
+"file": "cards/dikayaorkhideya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дикон",
+"key": "дикон",
+"file": "cards/dikon__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дикси",
+"key": "дикси",
+"file": "cards/card3icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Дилан",
+"key": "дилан",
+"file": "cards/dilan__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Динозаврик",
+"key": "динозаврик",
+"file": "cards/dinozavrik__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ДмитроГорский Продукт",
+"key": "дмитрогорскийпродукт",
+"file": "cards/dmitrogorskiyprodukt__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Добрая Аптека",
+"key": "добраяаптека",
+"file": "cards/dobrayaapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Добрострой",
+"key": "добрострой",
+"file": "cards/dobrostroy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Добрынинский",
+"key": "добрынинский",
+"file": "cards/dobryninskiy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Доктор Плюс",
+"key": "докторплюс",
+"file": "cards/doktorplyus__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Доктор Столетов Аптека",
+"key": "докторстолетоваптека",
+"file": "cards/doktorstoletovapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дом Доктор",
+"key": "домдоктор",
+"file": "cards/domdoktor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дома",
+"key": "дома",
+"file": "cards/doma__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Домашний Доктор",
+"key": "домашнийдоктор",
+"file": "cards/domashniydoktor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Доминго",
+"key": "доминго",
+"file": "cards/domingo__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ДомМаркет",
+"key": "доммаркет",
+"file": "cards/dommarket__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Домовид",
+"key": "домовид",
+"file": "cards/domovid__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Домовой",
+"key": "домовой",
+"file": "cards/card106icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "ДомоСтрой",
+"key": "домострой",
+"file": "cards/domostroy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ДомоТехника",
+"key": "домотехника",
+"file": "cards/domotekhnika__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дочки-Сыночки",
+"key": "дочкисыночки",
+"file": "cards/dochki_synochki__1.webp",
+"variant": 1,
+"aspect": 1.371
+},
+{
+"store": "Драгоценная Орхидея",
+"key": "драгоценнаяорхидея",
+"file": "cards/dragotsennayaorkhideya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дружище",
+"key": "дружище",
+"file": "cards/druzhische__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Дружный Мир",
+"key": "дружныймир",
+"file": "cards/druzhnyymir__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Евразия",
+"key": "евразия",
+"file": "cards/evraziya__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "ЕвроДом",
+"key": "евродом",
+"file": "cards/evrodom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Еврострой",
+"key": "еврострой",
+"file": "cards/evrostroy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Евротекс",
+"key": "евротекс",
+"file": "cards/evroteks__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Елисей",
+"key": "елисей",
+"file": "cards/elisey__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ермак",
+"key": "ермак",
+"file": "cards/ermak__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Есть Повод",
+"key": "естьповод",
+"file": "cards/estpovod__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Живая Аптека",
+"key": "живаяаптека",
+"file": "cards/zhivayaapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Живика",
+"key": "живика",
+"file": "cards/zhivika__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Живое Слово",
+"key": "живоеслово",
+"file": "cards/zhivoeslovo__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Заповедник",
+"key": "заповедник",
+"file": "cards/zapovednik__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Заходи",
+"key": "заходи",
+"file": "cards/zakhodi__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Здесь Аптека",
+"key": "здесьаптека",
+"file": "cards/zdesapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Здоровье",
+"key": "здоровье",
+"file": "cards/zdorove__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Здравсити",
+"key": "здравсити",
+"file": "cards/card79icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Зелёная Улица",
+"key": "зеленаяулица",
+"file": "cards/zelenayaulitsa__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотая Русь",
+"key": "золотаярусь",
+"file": "cards/zolotayarus__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотая Стрекоза",
+"key": "золотаястрекоза",
+"file": "cards/zolotayastrekoza__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотко",
+"key": "золотко",
+"file": "cards/zolotko__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотое Время",
+"key": "золотоевремя",
+"file": "cards/zolotoevremya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотое Яблоко",
+"key": "золотоеяблоко",
+"file": "cards/zolotoeyabloko__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотой",
+"key": "золотой",
+"file": "cards/zolotoy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотой Век",
+"key": "золотойвек",
+"file": "cards/zolotoyvek__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотой Прайд",
+"key": "золотойпрайд",
+"file": "cards/zolotoyprayd__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотой Прииск",
+"key": "золотойприиск",
+"file": "cards/zolotoypriisk__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золотой Телец",
+"key": "золотойтелец",
+"file": "cards/zolotoytelets__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Золушка",
+"key": "золушка",
+"file": "cards/zolushka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Зоогалерея",
+"key": "зоогалерея",
+"file": "cards/card49icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "ЗооМаркет",
+"key": "зоомаркет",
+"file": "cards/zoomarket__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ЗооМир",
+"key": "зоомир",
+"file": "cards/zoomir__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ЗооОптТорг.рф",
+"key": "зоооптторгрф",
+"file": "cards/zooopttorgrf__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Игроград",
+"key": "игроград",
+"file": "cards/igrograd__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Игрушка",
+"key": "игрушка",
+"file": "cards/igrushka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Игрушкино",
+"key": "игрушкино",
+"file": "cards/igrushkino__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Идеальная Пара",
+"key": "идеальнаяпара",
+"file": "cards/idealnayapara__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Идея",
+"key": "идея",
+"file": "cards/ideya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Изумруд",
+"key": "изумруд",
+"file": "cards/izumrud__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Икорный",
+"key": "икорный",
+"file": "cards/ikornyy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Иль де Ботэ",
+"key": "ильдеботэ",
+"file": "cards/card69icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Иль Дэ Ботэ",
+"key": "ильдэботэ",
+"file": "cards/il_de_bote__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Императорский Фарфор",
+"key": "императорскийфарфор",
+"file": "cards/imperatorskiyfarfor__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Империя Сумок",
+"key": "империясумок",
+"file": "cards/imperiya_sumok__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Индейка",
+"key": "индейка",
+"file": "cards/indeyka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Индейкин Дом",
+"key": "индейкиндом",
+"file": "cards/indeykindom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Индустрия Красоты",
+"key": "индустриякрасоты",
+"file": "cards/industriyakrasoty__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ИнМарт",
+"key": "инмарт",
+"file": "cards/inmart__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ИнФормат",
+"key": "информат",
+"file": "cards/informat__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ионас",
+"key": "ионас",
+"file": "cards/ionas__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Искусница",
+"key": "искусница",
+"file": "cards/iskusnitsa__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Йола Маркет",
+"key": "йоламаркет",
+"file": "cards/yolamarket__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "К-Раута",
+"key": "краута",
+"file": "cards/krauta__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Казанские Аптеки",
+"key": "казанскиеаптеки",
+"file": "cards/kazanskieapteki__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Каляев",
+"key": "каляев",
+"file": "cards/kalyaev__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Канапе",
+"key": "канапе",
+"file": "cards/card89icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Кант",
+"key": "кант",
+"file": "cards/kant__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Карона",
+"key": "карона",
+"file": "cards/card58icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Карусель",
+"key": "карусель",
+"file": "cards/card23icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Кассир.Ру",
+"key": "кассирру",
+"file": "cards/kassir_ru__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Квиксильвер",
+"key": "квиксильвер",
+"file": "cards/kviksilver__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Кенгуру",
+"key": "кенгуру",
+"file": "cards/card94icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Клуб Мастеров MasterClub",
+"key": "клубмастеровmasterclub",
+"file": "cards/klub_masterov_masterclub__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Колибри",
+"key": "колибри",
+"file": "cards/kolibri__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Комус",
+"key": "комус",
+"file": "cards/komus__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Кораблик",
+"key": "кораблик",
+"file": "cards/card146icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Котофей",
+"key": "котофеи",
+"file": "cards/kotofey__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Красное И Белое",
+"key": "красноеибелое",
+"file": "cards/krasnoe_i_beloe__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Красное&Белое",
+"key": "красноебелое",
+"file": "cards/card7icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Крошка Картошка",
+"key": "крошкакартошка",
+"file": "cards/kroshkakartoshka__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Крюгер",
+"key": "крюгер",
+"file": "cards/kryuger__1.webp",
+"variant": 1,
+"aspect": 1.0
+},
+{
+"store": "Л'Окситан",
+"key": "локситан",
+"file": "cards/card87icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Лего",
+"key": "лего",
+"file": "cards/lego__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "ЛекОптТорг",
+"key": "лекоптторг",
+"file": "cards/lekopttorg__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Лента",
+"key": "лента",
+"file": "cards/card12icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Леонардо",
+"key": "леонардо",
+"file": "cards/leonardo__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Леруа Мерлен",
+"key": "леруамерлен",
+"file": "cards/card17icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Линзмастер",
+"key": "линзмастер",
+"file": "cards/card144icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Лисичка",
+"key": "лисичка",
+"file": "cards/card125icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Лукойл",
+"key": "лукоил",
+"file": "cards/lukoyl__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Лэтуаль",
+"key": "лэтуаль",
+"file": "cards/letual__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Любитель моды",
+"key": "любительмоды",
+"file": "cards/card115icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Любужка",
+"key": "любужка",
+"file": "cards/card98icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "М.Видео",
+"key": "мвидео",
+"file": "cards/card27icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Магнит",
+"key": "магнит",
+"file": "cards/card4icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "МаккоЛи",
+"key": "макколи",
+"file": "cards/makkoli__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Максавит",
+"key": "максавит",
+"file": "cards/card135icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Максидом",
+"key": "максидом",
+"file": "cards/card75icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Матрас.ру",
+"key": "матрасру",
+"file": "cards/card46icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Медведково",
+"key": "медведково",
+"file": "cards/medvedkovo__1.webp",
+"variant": 1,
+"aspect": 1.565
+},
+{
+"store": "Мелодия здоровья",
+"key": "мелодияздоровья",
+"file": "cards/card60icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Метро",
+"key": "метро",
+"file": "cards/metro__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Мир шитья",
+"key": "миршитья",
+"file": "cards/card83icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Мираторг",
+"key": "мираторг",
+"file": "cards/miratorg__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Монро",
+"key": "монро",
+"file": "cards/monro__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Мосигра",
+"key": "мосигра",
+"file": "cards/mosigra__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Музторг",
+"key": "музторг",
+"file": "cards/card124icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "МясновЪ",
+"key": "мясновъ",
+"file": "cards/myasnov__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Мясновъ Отдохни",
+"key": "мясновъотдохни",
+"file": "cards/myasnov_otdohni__1.webp",
+"variant": 1,
+"aspect": 1.92
+},
+{
+"store": "На Колёсах",
+"key": "наколесах",
+"file": "cards/card104icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Надежда Фарм",
+"key": "надеждафарм",
+"file": "cards/nadezhdafarm__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Надежда Фарм НФ",
+"key": "надеждафармнф",
+"file": "cards/nadezhda_farm_nf__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Надо Маркет",
+"key": "надомаркет",
+"file": "cards/nadomarket__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Народная Аптека",
+"key": "народнаяаптека",
+"file": "cards/narodnayaapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Народная Линия",
+"key": "народнаялиния",
+"file": "cards/narodnayaliniya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Наш Дом",
+"key": "нашдом",
+"file": "cards/nashdom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Наш Продукт",
+"key": "нашпродукт",
+"file": "cards/nashprodukt__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Наша Обувь",
+"key": "нашаобувь",
+"file": "cards/nashaobuv__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Наше Золото",
+"key": "нашезолото",
+"file": "cards/nashezoloto__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Наше Серебро",
+"key": "нашесеребро",
+"file": "cards/nasheserebro__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Немецкая Обувь",
+"key": "немецкаяобувь",
+"file": "cards/nemetskayaobuv__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Непоседа",
+"key": "непоседа",
+"file": "cards/neposeda__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ника",
+"key": "ника",
+"file": "cards/nika__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Нияма",
+"key": "нияма",
+"file": "cards/niyama__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Новая Аптека",
+"key": "новаяаптека",
+"file": "cards/novayaapteka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Новый Книжный",
+"key": "новыйкнижный",
+"file": "cards/novyyknizhnyy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Новэкс",
+"key": "новэкс",
+"file": "cards/noveks__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Ноль Боль",
+"key": "нольболь",
+"file": "cards/nolbol__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Норман",
+"key": "норман",
+"file": "cards/norman__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Нужно",
+"key": "нужно",
+"file": "cards/nuzhno__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "О'Кей",
+"key": "окей",
+"file": "cards/card10icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Областной аптечный склад",
+"key": "областнойаптечныйсклад",
+"file": "cards/card74icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Обойкин",
+"key": "обоикин",
+"file": "cards/oboykin__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Ого!",
+"key": "ого",
+"file": "cards/ogo__1.webp",
+"variant": 1,
+"aspect": 1.466
+},
+{
+"store": "Озерки",
+"key": "озерки",
+"file": "cards/card122icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "ОфисМаг",
+"key": "офисмаг",
+"file": "cards/ofismag__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Павловская Курочка",
+"key": "павловскаякурочка",
+"file": "cards/pavlovskaya_kurochka__1.webp",
+"variant": 1,
+"aspect": 1.565
+},
+{
+"store": "Перекрёсток",
+"key": "перекресток",
+"file": "cards/card5icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Петрович",
+"key": "петрович",
+"file": "cards/petrovich__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Пицца Мафия",
+"key": "пиццамафия",
+"file": "cards/picca_mafiya__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Планета Здоровья",
+"key": "планетаздоровья",
+"file": "cards/planeta_zdorovya__1.webp",
+"variant": 1,
+"aspect": 1.6
+},
+{
+"store": "Победа",
+"key": "победа",
+"file": "cards/pobeda__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Подружка",
+"key": "подружка",
+"file": "cards/podruzhka__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Посуда Центр",
+"key": "посудацентр",
+"file": "cards/card101icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Правильная Корзинка",
+"key": "правильнаякорзинка",
+"file": "cards/card105icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Пульс Жизни",
+"key": "пульсжизни",
+"file": "cards/card137icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Пятёрочка",
+"key": "пятерочка",
+"file": "cards/card1icon__1.webp",
+"variant": 1,
+"aspect": 1.59
+},
+{
+"store": "Рандеву",
+"key": "рандеву",
+"file": "cards/randevu__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Реалъ",
+"key": "реалъ",
+"file": "cards/real__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Ренессанс",
+"key": "ренессанс",
+"file": "cards/renessans__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Ренессанс Страхование",
+"key": "ренессансстрахование",
+"file": "cards/card21icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Рив Гош",
+"key": "ривгош",
+"file": "cards/card19icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Ригла",
+"key": "ригла",
+"file": "cards/rigla__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Робек",
+"key": "робек",
+"file": "cards/card142icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Родник Здоровья",
+"key": "родникздоровья",
+"file": "cards/rodnik_zdorovya__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Роснефть",
+"key": "роснефть",
+"file": "cards/card6icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Сами с Усами",
+"key": "самисусами",
+"file": "cards/card95icon__1.webp",
+"variant": 1,
+"aspect": 1.59
+},
+{
+"store": "Самсон-Фарма",
+"key": "самсонфарма",
+"file": "cards/samson_farma__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Санлайт",
+"key": "санлаит",
+"file": "cards/sanlayt__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Сатурн",
+"key": "сатурн",
+"file": "cards/saturn__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Сафари",
+"key": "сафари",
+"file": "cards/card116icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Светофор",
+"key": "светофор",
+"file": "cards/svetofor__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Связной",
+"key": "связнои",
+"file": "cards/svyaznoy__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Синема Парк",
+"key": "синемапарк",
+"file": "cards/sinemapark__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Ситилинк",
+"key": "ситилинк",
+"file": "cards/card16icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "СмортМастер",
+"key": "смортмастер",
+"file": "cards/smortmaster__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Снежная Королева",
+"key": "снежнаякоролева",
+"file": "cards/card45icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Соколов",
+"key": "соколов",
+"file": "cards/sokolov__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Социалочка",
+"key": "социалочка",
+"file": "cards/sotsialochka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "СоюзЦветТорг",
+"key": "союзцветторг",
+"file": "cards/card81icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Спортмастер",
+"key": "спортмастер",
+"file": "cards/card8icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Столички",
+"key": "столички",
+"file": "cards/stolichki__1.webp",
+"variant": 1,
+"aspect": 1.565
+},
+{
+"store": "Столички Аптеки",
+"key": "столичкиаптеки",
+"file": "cards/stolichkiapteki__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Стройка",
+"key": "стройка",
+"file": "cards/card56icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "СуперАптека",
+"key": "супераптека",
+"file": "cards/card109icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "СуперСамсон",
+"key": "суперсамсон",
+"file": "cards/card126icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Счастливый взгляд",
+"key": "счастливыйвзгляд",
+"file": "cards/card48icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Ташир Пицца",
+"key": "таширпицца",
+"file": "cards/tashirpitstsa__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Твое",
+"key": "твое",
+"file": "cards/tvoe__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Твой",
+"key": "твой",
+"file": "cards/tvoy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Твой Дом",
+"key": "твойдом",
+"file": "cards/tvoydom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Технопарк",
+"key": "технопарк",
+"file": "cards/tekhnopark__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Техносила",
+"key": "техносила",
+"file": "cards/card121icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Тофа",
+"key": "тофа",
+"file": "cards/tofa__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "ТриалСпорт",
+"key": "триалспорт",
+"file": "cards/trialsport__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "У Палыча",
+"key": "упалыча",
+"file": "cards/u_palycha__1.webp",
+"variant": 1,
+"aspect": 2.045
+},
+{
+"store": "Удача",
+"key": "удача",
+"file": "cards/udacha__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Улыбка Радуги",
+"key": "улыбкарадуги",
+"file": "cards/card70icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Умная Игрушка",
+"key": "умнаяигрушка",
+"file": "cards/umnayaigrushka__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Универсам Вместе",
+"key": "универсамвместе",
+"file": "cards/universamvmeste__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Унидом",
+"key": "унидом",
+"file": "cards/unidom__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Унция",
+"key": "унция",
+"file": "cards/untsiya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "УпакЦентр",
+"key": "упакцентр",
+"file": "cards/upaktsentr__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Уральская Фабрика Мяса",
+"key": "уральскаяфабрикамяса",
+"file": "cards/uralskayafabrikamyasa__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Уют",
+"key": "уют",
+"file": "cards/uyut__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Уютерра",
+"key": "уютерра",
+"file": "cards/uyuterra__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Фамилия",
+"key": "фамилия",
+"file": "cards/familiya__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Фасоль",
+"key": "фасоль",
+"file": "cards/fasol__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ФиксПрайс",
+"key": "фикспрайс",
+"file": "cards/fiksprays__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Фонарик",
+"key": "фонарик",
+"file": "cards/fonarik__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "ХмельСолод",
+"key": "хмельсолод",
+"file": "cards/khmelsolod__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ХозМакс",
+"key": "хозмакс",
+"file": "cards/khozmaks__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Холодильник.ру",
+"key": "холодильникру",
+"file": "cards/card55icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Цветной",
+"key": "цветной",
+"file": "cards/card118icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Цветовик",
+"key": "цветовик",
+"file": "cards/card61icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Цветы Мира",
+"key": "цветымира",
+"file": "cards/cvety_mira__1.webp",
+"variant": 1,
+"aspect": 1.569
+},
+{
+"store": "ЦентрОбувь",
+"key": "центробувь",
+"file": "cards/tsentrobuv__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "ЦУМ",
+"key": "цум",
+"file": "cards/tsum__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Чайхона Номер",
+"key": "чаихонаномер",
+"file": "cards/chayhona_nomer__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "ЧГ",
+"key": "чг",
+"file": "cards/chg__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "Чижик",
+"key": "чижик",
+"file": "cards/chizhik__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Чистая Линия",
+"key": "чистаялиния",
+"file": "cards/chistayaliniya__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Читай-город",
+"key": "читайгород",
+"file": "cards/card15icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "ЧТ",
+"key": "чт",
+"file": "cards/card130icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "ШинСервис",
+"key": "шинсервис",
+"file": "cards/shinservis__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Школьник",
+"key": "школьник",
+"file": "cards/shkolnik__1.webp",
+"variant": 1,
+"aspect": 1.548
+},
+{
+"store": "Шоколадница",
+"key": "шоколадница",
+"file": "cards/shokoladnitsa__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Щедрый",
+"key": "щедрый",
+"file": "cards/schedryy__1.webp",
+"variant": 1,
+"aspect": 1.552
+},
+{
+"store": "Эконика",
+"key": "эконика",
+"file": "cards/ekonika__1.webp",
+"variant": 1,
+"aspect": 1.586
+},
+{
+"store": "ЭкономСтрой",
+"key": "экономстрои",
+"file": "cards/ekonomstroy__1.webp",
+"variant": 1,
+"aspect": 1.178
+},
+{
+"store": "Элекс",
+"key": "элекс",
+"file": "cards/card26icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Эльдорадо",
+"key": "эльдорадо",
+"file": "cards/card93icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Южный+",
+"key": "южныи",
+"file": "cards/yuzhnyy__1.webp",
+"variant": 1,
+"aspect": 1.569
+},
+{
+"store": "Я буду жить 100 лет",
+"key": "ябудужить100лет",
+"file": "cards/card114icon__1.webp",
+"variant": 1,
+"aspect": 1.585
+},
+{
+"store": "Якитория",
+"key": "якитория",
+"file": "cards/yakitoriya__1.webp",
+"variant": 1,
+"aspect": 1.582
+},
+{
+"store": "Ярмарка",
+"key": "ярмарка",
+"file": "cards/yarmarka__1.webp",
+"variant": 1,
+"aspect": 1.552
+}
+]
+}
