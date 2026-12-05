@@ -17,11 +17,11 @@ interface CardDao {
     fun observeAll(): Flow<List<CardWithDetails>>
 
     @Transaction
-    @Query("SELECT * FROM cards WHERE id = :id")
+    @Query("SELECT * FROM cards WHERE id = :id AND deleted = 0")
     fun observeById(id: String): Flow<CardWithDetails?>
 
     @Transaction
-    @Query("SELECT * FROM cards WHERE id = :id")
+    @Query("SELECT * FROM cards WHERE id = :id AND deleted = 0")
     suspend fun getById(id: String): CardWithDetails?
 
     @Transaction

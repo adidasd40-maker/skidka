@@ -31,6 +31,8 @@ enum class ThemeMode(val title: String) {
 }
 
 data class AppSettings(
+    /** Передавать штрихкод карты на часы Wear OS. */
+    val watchBarcodeSync: Boolean = true,
     val viewMode: ViewMode = ViewMode.LIST,
     val sortMode: SortMode = SortMode.CUSTOM,
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
@@ -77,6 +79,7 @@ class SettingsRepository(private val context: Context) {
         val boostBrightness = booleanPreferencesKey("boost_brightness")
         val keepScreenOn = booleanPreferencesKey("keep_screen_on")
         val showNumber = booleanPreferencesKey("show_number")
+    val watchBarcodeSync = booleanPreferencesKey("watch_barcode_sync")
         val barcodeScale = floatPreferencesKey("barcode_scale")
         val autoBackup = booleanPreferencesKey("auto_backup")
         val wifiOnly = booleanPreferencesKey("backup_wifi_only")
@@ -101,6 +104,7 @@ class SettingsRepository(private val context: Context) {
             boostBrightness = p[Keys.boostBrightness] ?: true,
             keepScreenOn = p[Keys.keepScreenOn] ?: true,
             showNumberOnBarcode = p[Keys.showNumber] ?: true,
+    watchBarcodeSync = p[Keys.watchBarcodeSync] ?: true,
             barcodeScale = p[Keys.barcodeScale] ?: 1f,
             autoBackupEnabled = p[Keys.autoBackup] ?: true,
             backupWifiOnly = p[Keys.wifiOnly] ?: false,
@@ -124,6 +128,9 @@ class SettingsRepository(private val context: Context) {
     suspend fun setBoostBrightness(value: Boolean) = edit { it[Keys.boostBrightness] = value }
     suspend fun setKeepScreenOn(value: Boolean) = edit { it[Keys.keepScreenOn] = value }
     suspend fun setShowNumber(value: Boolean) = edit { it[Keys.showNumber] = value }
+
+    /** Включение передачи штрихкода на часы (аудит A-04). */
+    suspend fun setWatchBarcodeSync(value: Boolean) = edit { it[Keys.watchBarcodeSync] = value }
     suspend fun setBarcodeScale(value: Float) = edit { it[Keys.barcodeScale] = value }
     suspend fun setAutoBackup(value: Boolean) = edit { it[Keys.autoBackup] = value }
     suspend fun setBackupWifiOnly(value: Boolean) = edit { it[Keys.wifiOnly] = value }

@@ -125,13 +125,27 @@ class BackupViewModel(private val container: AppContainer) : ViewModel() {
                     code = code.trim(),
                     clientId = clientId,
                     redirectUri = ru.bereza.megakart.BuildConfig.YANDEX_REDIRECT_URI,
-                    clientSecret = ru.bereza.megakart.BuildConfig.YANDEX_CLIENT_SECRET
-                        .takeIf { it.isNotBlank() }
+                    // client_secret не передаётся: публичный клиент, обмен по коду.
+                    clientSecret = null
                 )
             }
                 .onSuccess { result ->
                     android.util.Log.d("YandexAuth", "token ok, expires=${result.expiresInSeconds}")
-                    container.tokenStore.save(result.token, null, null)
+                    // Срок действия сохраняем, иначе токен «живёт» только до сбоя.
+                    val saved = container.tokenStore.save(
+                        result.token,
+                        null,
+                        System.currentTimeMillis() + result.expiresInSeconds * 1000L
+                    )
+                    if (!saved) {
+                        _state.update {
+                            it.copy(
+                                busy = false,
+                                error = "Не удалось сохранить токен. Попробуйте ещё раз."
+                            )
+                        }
+                        return@launch
+                    }
                     val login = runCatching { YandexOAuth.fetchLogin(result.token) }.getOrNull()
                     if (login != null) container.tokenStore.save(result.token, login, null)
                     _state.update {

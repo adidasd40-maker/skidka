@@ -12,10 +12,19 @@ class TokenStore(private val secureStore: SecureStore) {
 
     fun isConnected(): Boolean = token() != null
 
-    fun save(token: String, login: String?, expiresAt: Long?) {
-        secureStore.put(KEY_TOKEN, token)
+    /**
+     * Сохраняет токен. Аудит A-07: результат записи проверяется —
+     * раньше сбой Keystore оставался незамеченным, и экран показывал
+     * «подключено», хотя токен не сохранился.
+     * @return true, если токен реально записан и прочитан обратно.
+     */
+    fun save(token: String, login: String?, expiresAt: Long?): Boolean {
+        val tokenOk = secureStore.put(KEY_TOKEN, token) &&
+            secureStore.get(KEY_TOKEN) == token
+        if (!tokenOk) return false
         secureStore.put(KEY_LOGIN, login.orEmpty())
         secureStore.put(KEY_EXPIRES, (expiresAt ?: 0L).toString())
+        return true
     }
 
     fun login(): String? = secureStore.get(KEY_LOGIN)?.takeIf { it.isNotBlank() }

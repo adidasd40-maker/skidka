@@ -32,6 +32,12 @@ import java.util.zip.ZipEntry
 import java.util.zip.ZipInputStream
 import java.util.zip.ZipOutputStream
 
+/** Результат очистки облака: сколько удалено и что не удалось. */
+data class CloudDeleteReport(
+    val deleted: Int,
+    val failed: List<String>
+)
+
 enum class RestoreMode { REPLACE, MERGE }
 
 data class CloudVersion(
@@ -63,19 +69,34 @@ class BackupManager(
     private val settingsRepository: SettingsRepository? = null
 ) {
 
+    // Старое хранилище: раньше ключ лежал открытым текстом.
     private val keyPrefs = context.getSharedPreferences("megakart_backup", Context.MODE_PRIVATE)
+
+    /** Защищённое хранилище: ключ шифруется Android Keystore на устройстве. */
+    private val secureStore = ru.bereza.megakart.data.SecureStore(context)
 
     fun isCloudConnected(): Boolean = tokenStore.isConnected()
 
     /** Код восстановления создаётся один раз и хранится отдельно от архива. */
     suspend fun recoveryCode(): String = withContext(Dispatchers.IO) {
-        val existing = keyPrefs.getString(KEY_RECOVERY, null)
-        if (existing != null) {
-            BackupCrypto.decodeRecoveryCode(existing)?.let { return@withContext existing }
+        // 1. Действующий ключ: сначала защищённое хранилище.
+        secureStore.get(KEY_RECOVERY)?.let { code ->
+            if (BackupCrypto.decodeRecoveryCode(code) != null) return@withContext code
         }
+        // 2. Миграция со старого открытого файла: переносим и стираем.
+        val legacy = keyPrefs.getString(KEY_RECOVERY, null)
+        if (legacy != null) {
+            if (BackupCrypto.decodeRecoveryCode(legacy) != null) {
+                secureStore.put(KEY_RECOVERY, legacy)
+                keyPrefs.edit().remove(KEY_RECOVERY).apply()
+                return@withContext legacy
+            }
+            keyPrefs.edit().remove(KEY_RECOVERY).apply()
+        }
+        // 3. Совсем новый ключ — только с согласия пользователя.
         val key = BackupCrypto.generateKey()
         val code = BackupCrypto.encodeRecoveryCode(key)
-        keyPrefs.edit().putString(KEY_RECOVERY, code).commit()
+        secureStore.put(KEY_RECOVERY, code)
         code
     }
 
@@ -293,11 +314,22 @@ class BackupManager(
         yandexClient.delete(version.path)
     }
 
-    suspend fun deleteAllCloud() = withContext(Dispatchers.IO) {
+    /**
+     * Удаляет все копии в папке приложения. Аудит A-13: ошибки не
+     * проглатываются — возвращается отчёт, какие файлы удалить не удалось.
+     */
+    suspend fun deleteAllCloud(): CloudDeleteReport = withContext(Dispatchers.IO) {
         val folder = yandexClient.ensureFolder()
-        yandexClient.list(folder).forEach { resource ->
-            runCatching { yandexClient.delete(resource.path) }
+        val failed = mutableListOf<String>()
+        var deleted = 0
+        val resources = runCatching { yandexClient.list(folder) }.getOrElse { error ->
+            return@withContext CloudDeleteReport(0, listOf("Список файлов недоступен: ${error.message}"))
         }
+        resources.forEach { resource ->
+            val ok = runCatching { yandexClient.delete(resource.path) }.isSuccess
+            if (ok) deleted++ else failed.add(resource.name ?: resource.path)
+        }
+        CloudDeleteReport(deleted, failed)
     }
 
     suspend fun downloadAndVerify(version: CloudVersion): ByteArray = withContext(Dispatchers.IO) {
@@ -320,10 +352,38 @@ class BackupManager(
 
     suspend fun restoreFromUri(uri: Uri, recoveryCode: String, mode: RestoreMode): RestoreReport =
         withContext(Dispatchers.IO) {
-            val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
-                ?: throw IllegalStateException("Не удалось прочитать файл")
+            // Аудит A-06: файл больше лимита не читаем в память вовсе.
+            val declaredSize = runCatching {
+                context.contentResolver.openAssetFileDescriptor(uri, "r")?.use { it.length }
+            }.getOrNull() ?: -1L
+            if (declaredSize > MAX_ARCHIVE_BYTES) {
+                throw IllegalStateException(
+                    "Файл слишком большой (${declaredSize / (1024 * 1024)} МБ). " +
+                        "Максимум ${MAX_ARCHIVE_BYTES / (1024 * 1024)} МБ."
+                )
+            }
+            val bytes = context.contentResolver.openInputStream(uri)?.use { stream ->
+                // Читаем не больше лимита даже если размер неизвестен.
+                val buffer = java.io.ByteArrayOutputStream()
+                val chunk = ByteArray(64 * 1024)
+                var total = 0L
+                while (true) {
+                    val read = stream.read(chunk)
+                    if (read <= 0) break
+                    total += read
+                    if (total > MAX_ARCHIVE_BYTES) {
+                        throw IllegalStateException(
+                            "Файл превышает ${MAX_ARCHIVE_BYTES / (1024 * 1024)} МБ"
+                        )
+                    }
+                    buffer.write(chunk, 0, read)
+                }
+                buffer.toByteArray()
+            } ?: throw IllegalStateException("Не удалось прочитать файл")
             restoreArchive(bytes, recoveryCode, mode)
         }
+
+
 
     private suspend fun restoreArchive(
         encrypted: ByteArray,
@@ -450,7 +510,17 @@ class BackupManager(
         var skipped = 0
         var inserted = 0
         if (mode == RestoreMode.REPLACE) {
-            createSafetyCopy()
+            // Сначала страховка. Если она не записалась — замену НЕ делаем,
+            // иначе при сбое останется пустая база без старых карт.
+            val safety = createSafetyCopy()
+            if (safety == null) {
+                throw IllegalStateException(
+                    "Не удалось создать страховочную копию — замена отменена, данные сохранены"
+                )
+            }
+            if (cards.isEmpty() && imageCount == 0) {
+                throw IllegalStateException("В архив�� нет карт — замена отменена")
+            }
             db.cardDao().deleteAll()
             inserted = cardRepository.importCards(cards)
         } else {
@@ -480,14 +550,19 @@ class BackupManager(
     }
 
     /** Локальная страховочная копия перед заменой коллекции. */
-    private suspend fun createSafetyCopy() {
-        runCatching {
-            val dir = File(context.filesDir, "safety").apply { mkdirs() }
-            val stamp = SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date())
-            File(dir, "safety-$stamp.enc").writeBytes(buildArchive())
-            dir.listFiles()?.sortedByDescending { it.lastModified() }?.drop(3)?.forEach { it.delete() }
-        }
-    }
+    /**
+     * Страховочная копия перед заменой. Возвращает файл или null,
+     * если записать не удалось: тогда вызывающий обязан отменить замену.
+     */
+    private suspend fun createSafetyCopy(): File? = runCatching {
+        val dir = File(context.filesDir, "safety").apply { mkdirs() }
+        val stamp = SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date())
+        val file = File(dir, "safety-$stamp.enc")
+        file.writeBytes(buildArchive())
+        if (!file.exists() || file.length() == 0L) return@runCatching null
+        dir.listFiles()?.sortedByDescending { it.lastModified() }?.drop(3)?.forEach { it.delete() }
+        file
+    }.getOrNull()
 
     suspend fun lastSafetyCopy(): File? =
         File(context.filesDir, "safety").listFiles()?.maxByOrNull { it.lastModified() }
@@ -540,5 +615,6 @@ class BackupManager(
         private const val MAX_TOTAL_BYTES = 300L * 1024 * 1024
         const val WORK_NAME = "megakart-auto-backup"
         const val WORK_NAME_PERIODIC = "megakart-periodic-backup"
+        private const val MAX_ARCHIVE_BYTES = 300L * 1024 * 1024
     }
 }

@@ -179,33 +179,42 @@ class YandexDiskClient(private val tokenStore: TokenStore) {
     }
 
     suspend fun list(folderPath: String): List<Resource> {
-        val json = try {
-            call(
-                "GET",
-                "/resources",
-                mapOf(
-                    "path" to folderPath,
-                    "limit" to "200",
-                    "sort" to "-created",
-                    "fields" to "_embedded.items.name,_embedded.items.path,_embedded.items.size,_embedded.items.modified,_embedded.items.type"
+        // Аудит A-10: постраничный обход (было: только первые 200 файлов).
+        val result = ArrayList<Resource>()
+        var offset = 0
+        val limit = 200
+        while (true) {
+            val json = try {
+                call(
+                    "GET",
+                    "/resources",
+                    mapOf(
+                        "path" to folderPath,
+                        "limit" to limit.toString(),
+                        "offset" to offset.toString(),
+                        "sort" to "-created",
+                        "fields" to "_embedded.items.name,_embedded.items.path,_embedded.items.size,_embedded.items.modified,_embedded.items.type"
+                    )
                 )
-            )
-        } catch (e: ApiException) {
-            if (e.statusCode == 404) return emptyList() else throw e
-        } ?: return emptyList()
-        val items: JSONArray = json.optJSONObject("_embedded")?.optJSONArray("items") ?: return emptyList()
-        val result = ArrayList<Resource>(items.length())
-        for (i in 0 until items.length()) {
-            val o = items.optJSONObject(i) ?: continue
-            result.add(
-                Resource(
-                    name = o.optString("name"),
-                    path = o.optString("path"),
-                    size = o.optLong("size"),
-                    modified = o.optString("modified").takeIf { it.isNotBlank() },
-                    isDir = o.optString("type") == "dir"
+            } catch (e: ApiException) {
+                if (e.statusCode == 404) return emptyList() else throw e
+            } ?: return result
+            val embedded = json.optJSONObject("_embedded") ?: return result
+            val items: JSONArray = embedded.optJSONArray("items") ?: return result
+            for (i in 0 until items.length()) {
+                val o = items.optJSONObject(i) ?: continue
+                result.add(
+                    Resource(
+                        name = o.optString("name"),
+                        path = o.optString("path"),
+                        size = o.optLong("size"),
+                        modified = o.optString("modified").takeIf { it.isNotBlank() },
+                        isDir = o.optString("type") == "dir"
+                    )
                 )
-            )
+            }
+            if (items.length() < limit) break
+            offset += items.length()
         }
         return result
     }

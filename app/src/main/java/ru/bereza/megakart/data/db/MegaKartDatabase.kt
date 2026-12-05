@@ -77,7 +77,9 @@ abstract class MegaKartDatabase : RoomDatabase() {
         private fun build(context: Context): MegaKartDatabase =
             Room.databaseBuilder(context, MegaKartDatabase::class.java, NAME)
                 .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
-                .fallbackToDestructiveMigrationOnDowngrade(dropAllTables = true)
+                // Откат на старую версию НЕ удаляет данные: пользователь терял карты
+        // после установки предыдущей сборки. Оставляем базу как есть.
+        .fallbackToDestructiveMigrationOnDowngrade(dropAllTables = false)
                 .build()
     }
 }

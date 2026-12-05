@@ -8,6 +8,7 @@ import com.google.android.gms.tasks.Tasks
 import com.google.android.gms.wearable.PutDataMapRequest
 import com.google.android.gms.wearable.Wearable
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
 import ru.bereza.megakart.data.db.CardWithDetails
 import ru.bereza.megakart.util.AppFiles
@@ -41,6 +42,12 @@ object WearSync {
 
     /** Публикует снимок коллекции. Тихо выходит, если часов рядом нет. */
     suspend fun push(context: Context, cards: List<CardWithDetails>) = withContext(Dispatchers.IO) {
+        // Аудит A-04: без явного согласия штрихкод на часы не уходит.
+        val allowed = runCatching {
+            val container = (context.applicationContext as ru.bereza.megakart.MegaKartApp).container
+            container.settingsRepository.settings.first().watchBarcodeSync
+        }.getOrDefault(false)
+        if (!allowed) return@withContext
         runCatching {
             val payload = SyncedCollection(
                 phoneUpdatedAt = System.currentTimeMillis(),

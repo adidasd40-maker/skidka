@@ -40,3 +40,9 @@ Thumbs.db
 *.mp4
 *.mov
 *.avi
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+secrets.properties

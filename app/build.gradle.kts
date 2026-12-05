@@ -15,8 +15,8 @@ android {
         applicationId = "ru.bereza.skidka"
         minSdk = 24
         targetSdk = 36
-        versionCode = 61
-        versionName = "1.5.8"
+        versionCode = 62
+        versionName = "1.6.0-beta"
 
         vectorDrawables { useSupportLibrary = true }
 
@@ -26,8 +26,10 @@ android {
             ?: "https://oauth.yandex.ru/verification_code"
         buildConfigField("String", "YANDEX_CLIENT_ID", "\"$yandexClientId\"")
         buildConfigField("String", "YANDEX_REDIRECT_URI", "\"$yandexRedirect\"")
-        val yandexSecret = (project.findProperty("yandex.clientSecret") as String?).orEmpty()
-        buildConfigField("String", "YANDEX_CLIENT_SECRET", "\"$yandexSecret\"")
+        // Секрет в APK не встраивается: содержимое APK публично (аудит A-01).
+        // Секрет больше не публикуется в конструкторе: обмен кода идёт
+        // через PKCE, client_secret в APK не нужен и недопустим.
+        buildConfigField("String", "YANDEX_CLIENT_SECRET", "\"\"")
 
         // РЎСЃС‹Р»РєР° РЅР° РѕРїР»Р°С‚Сѓ РґР»СЏ РїРѕРґРґРµСЂР¶РєРё СЂР°Р·СЂР°Р±РѕС‚С‡РёРєР° (Р®Kassa / Р®Money).
         // РџРѕРґРґРµСЂР¶РёРІР°РµС‚СЃСЏ РїРѕРґСЃС‚Р°РЅРѕРІРєР° {amount}; РµСЃР»Рё РїСѓСЃС‚Рѕ вЂ” СЌРєСЂР°РЅ РїРѕРєР°Р¶РµС‚ РёРЅСЃС‚СЂСѓРєС†РёСЋ.
@@ -73,6 +75,12 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+        unitTests.isIncludeAndroidResources = true
+        unitTests.all { it.enabled = providers.gradleProperty("runUnitTests").isPresent }
     }
 
     buildFeatures {
