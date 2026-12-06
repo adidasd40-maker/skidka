@@ -25,7 +25,19 @@ data class WidgetCardData(
 object CardWidgetData {
 
     /** Предельная ширина обложки в виджете: тяжёлые битмапы там не нужны. */
-    private const val COVER_SIZE = 256
+    private const val COVER_SIZE = 192
+
+    /**
+     * Кэш готовых битмапов на время жизни процесса. Ключ — путь обложки,
+     * поэтому повторная перерисовка виджета не декодирует картинки заново.
+     * Размер ограничен, чтобы 200 карт не держали в памяти мегабайты.
+     */
+    private val coverCache = object : LinkedHashMap<String, Bitmap>(32, 0.75f, true) {
+        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Bitmap>?): Boolean =
+            size > MAX_CACHE_ENTRIES
+    }
+
+    private const val MAX_CACHE_ENTRIES = 120
 
     /**
      * Порядок карт: избранные первыми, затем недавно использованные,
@@ -88,15 +100,26 @@ object CardWidgetData {
                 ?.let { return it }
         }
         val coverPath = item.card.artworkAsset ?: item.frontImage?.path
-        runCatching { container.cardArtRepository.load(coverPath, COVER_SIZE) }
-            .getOrNull()
+        cached(coverPath) { container.cardArtRepository.load(coverPath, COVER_SIZE) }
             ?.let { return it }
         // Макета нет — подбираем по названию, чтобы не было пустого цветного квадрата.
         val suggested = runCatching {
             runBlocking {
                 container.cardArtRepository.defaultFor(item.card.storeId, item.card.storeName)
             }
-        }.getOrNull()
-        return runCatching { container.cardArtRepository.load(suggested, COVER_SIZE) }.getOrNull()
+        }.getOrNull() ?: return null
+        return cached(suggested) { container.cardArtRepository.load(suggested, COVER_SIZE) }
+    }
+
+    /** Берёт обложку из кэша или загружает один раз. */
+    private fun cached(
+        key: String?,
+        loader: () -> Bitmap?
+    ): Bitmap? {
+        if (key.isNullOrBlank()) return null
+        synchronized(coverCache) { coverCache[key] }?.let { return it }
+        val loaded = runCatching(loader).getOrNull() ?: return null
+        synchronized(coverCache) { coverCache[key] = loaded }
+        return loaded
     }
 }

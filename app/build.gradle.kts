@@ -15,8 +15,8 @@ android {
         applicationId = "ru.bereza.skidka"
         minSdk = 24
         targetSdk = 36
-        versionCode = 64
-        versionName = "1.6.1-beta"
+        versionCode = 68
+        versionName = "1.7.1-beta"
 
         vectorDrawables { useSupportLibrary = true }
 

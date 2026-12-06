@@ -267,48 +267,10 @@ open class CardWidgetProvider : AppWidgetProvider() {
         if (onlyFavorites) all.filter { it.card.favorite } else all
 
     private fun loadCards(context: Context): List<WidgetCard> {
-        val container = runCatching { (context.applicationContext as MegaKartApp).container }
-            .getOrNull() ?: return emptyList()
-        return runCatching {
-            val all = runBlocking { container.cardRepository.cards.first() }
-            val list = filterCards(all)
-            list.sortedByDescending { it.card.favorite }.map { item ->
-                // Свой макет важнее фирменного; грузим его с диска.
-                // Размер небольшой: лаунчер перерисовывает плитки на каждый шаг
-                // растягивания, тяжёлые битмапы там тормозят.
-                val customFile = ru.bereza.megakart.util.AppFiles.resolve(
-                    context,
-                    item.card.customArt
-                )
-                val loaded = if (customFile != null) {
-                    runCatching {
-                        android.graphics.BitmapFactory.decodeFile(customFile.absolutePath)
-                    }.getOrNull()
-                } else {
-                    val coverPath = item.card.artworkAsset ?: item.frontImage?.path
-                    val fromCard = runCatching {
-                        container.cardArtRepository.load(coverPath, 256)
-                    }.getOrNull()
-                    // Макета нет — подбираем по названию магазина, чтобы
-                    // в виджете была фирменная обложка, а не цветной квадрат.
-                    fromCard ?: runCatching {
-                        val asset = runBlocking {
-                            container.cardArtRepository.defaultFor(
-                                item.card.storeId,
-                                item.card.storeName
-                            )
-                        }
-                        container.cardArtRepository.load(asset, 256)
-                    }.getOrNull()
-                }
-                val software = if (loaded != null && loaded.config == android.graphics.Bitmap.Config.HARDWARE) {
-                    loaded.copy(android.graphics.Bitmap.Config.ARGB_8888, false)
-                } else {
-                    loaded
-                }
-                WidgetCard(item.card.id, item.card.storeName, software, item.card.paletteId)
-            }
-        }.getOrDefault(emptyList())
+        // Общий источник данных: тот же порядок и обложки, что в сетке и списке.
+        return CardWidgetData.load(context, favoritesOnly = onlyFavorites).map { data ->
+            WidgetCard(data.id, data.name, data.cover, data.paletteId)
+        }
     }
 
     companion object {

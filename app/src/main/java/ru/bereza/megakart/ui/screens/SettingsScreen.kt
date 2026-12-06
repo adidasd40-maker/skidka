@@ -151,6 +151,12 @@ fun SettingsScreen(
     var updateMessage by remember { mutableStateOf<String?>(null) }
     var updateLink by remember { mutableStateOf<String?>(null) }
     var checkingUpdate by remember { mutableStateOf(false) }
+    // Найденный релиз GitHub: нужен для скачивания APK.
+    var downloadingUpdate by remember { mutableStateOf(false) }
+    var downloadProgress by remember { mutableStateOf(0) }
+    var githubRelease by remember {
+        mutableStateOf<ru.bereza.megakart.util.GitHubUpdates.Release?>(null)
+    }
     val updateScope = androidx.compose.runtime.rememberCoroutineScope()
     var themeDialog by remember { mutableStateOf(false) }
 
@@ -346,31 +352,39 @@ fun SettingsScreen(
                         if (checkingUpdate) return@NavigationRow
                         checkingUpdate = true
                         updateScope.launch {
-                            val latest = kotlinx.coroutines.withContext(
+                            // Сначала GitHub Releases: там есть APK и список изменений.
+                            val release = kotlinx.coroutines.withContext(
                                 kotlinx.coroutines.Dispatchers.IO
-                            ) { ru.bereza.megakart.util.UpdateChecker.latestVersion() }
+                            ) { ru.bereza.megakart.util.GitHubUpdates.latest() }
                             val current = ru.bereza.megakart.BuildConfig.VERSION_NAME
                             checkingUpdate = false
-                            when {
-                                latest == null -> {
-                                    updateMessage = "Не удалось проверить обновления. " +
-                                        "Проверьте интернет и попробуйте ещё раз."
-                                    updateLink = null
-                                }
-
-                                ru.bereza.megakart.util.UpdateChecker
-                                    .compare(latest, current) > 0 -> {
-                                    updateMessage = "Доступна версия $latest. " +
-                                        "У вас $current."
-                                    updateLink =
-                                        "https://www.rustore.ru/catalog/app/ru.bereza.skidka"
-                                }
-
-                                else -> {
-                                    updateMessage = "У вас последняя версия ($current)."
-                                    updateLink = null
+                            if (release == null) {
+                                updateMessage = "Не удалось проверить обновления. " +
+                                    "Проверьте интернет и попробуйте ещё раз."
+                                updateLink = null
+                                githubRelease = null
+                                return@launch
+                            }
+                            if (!ru.bereza.megakart.util.GitHubUpdates.isNewer(
+                                    release.version,
+                                    current
+                                )
+                            ) {
+                                updateMessage = "У вас последняя версия ($current)."
+                                updateLink = null
+                                githubRelease = null
+                                return@launch
+                            }
+                            githubRelease = release
+                            updateMessage = buildString {
+                                append("Доступна версия ${release.version}. ")
+                                append("У вас $current.")
+                                if (release.notes.isNotBlank()) {
+                                    append("\n\nЧто нового:\n")
+                                    append(release.notes.take(1200))
                                 }
                             }
+                            updateLink = ru.bereza.megakart.util.GitHubUpdates.RELEASES_PAGE
                         }
                     }
                     NavigationRow(
@@ -439,14 +453,54 @@ fun SettingsScreen(
             title = { Text("Обновления") },
             text = { Text(updateMessage!!) },
             confirmButton = {
+                val release = githubRelease
                 val link = updateLink
-                if (link != null) {
+                if (release != null) {
+                    // Скачиваем APK релиза и отдаём его системному установщику.
+                    TextButton(
+                        onClick = {
+                            if (downloadingUpdate) return@TextButton
+                            downloadingUpdate = true
+                            downloadProgress = 0
+                            updateScope.launch {
+                                val apk = kotlinx.coroutines.withContext(
+                                    kotlinx.coroutines.Dispatchers.IO
+                                ) {
+                                    ru.bereza.megakart.util.GitHubUpdates.download(
+                                        context,
+                                        release
+                                    ) { percent ->
+                                        downloadProgress = percent
+                                    }
+                                }
+                                downloadingUpdate = false
+                                updateMessage = null
+                                if (apk == null) {
+                                    updateMessage = "Не удалось скачать обновление. " +
+                                        "Проверьте интернет и попробуйте ещё раз."
+                                    updateLink = ru.bereza.megakart.util.GitHubUpdates.RELEASES_PAGE
+                                    return@launch
+                                }
+                                if (!ru.bereza.megakart.util.GitHubUpdates.install(context, apk)) {
+                                    // Нет разрешения на установку — ведём в настройки.
+                                    ru.bereza.megakart.util.GitHubUpdates
+                                        .openInstallSettings(context)
+                                }
+                            }
+                        }
+                    ) {
+                        Text(
+                            if (downloadingUpdate) "Скачиваю… $downloadProgress%"
+                            else "Скачать и установить"
+                        )
+                    }
+                } else if (link != null) {
                     TextButton(
                         onClick = {
                             updateMessage = null
                             openUrl(context, link)
                         }
-                    ) { Text("Открыть RuStore") }
+                    ) { Text("Открыть страницу релизов") }
                 } else {
                     TextButton(onClick = { updateMessage = null }) { Text("Понятно") }
                 }
