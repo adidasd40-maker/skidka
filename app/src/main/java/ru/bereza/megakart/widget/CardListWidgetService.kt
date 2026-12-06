@@ -80,10 +80,16 @@ class CardListFactory(private val context: Context) : RemoteViewsService.RemoteV
 
     private fun load() {
         val app = context.applicationContext as? MegaKartApp ?: return
-        val cards = runCatching {
-            kotlinx.coroutines.runBlocking { app.container.database.cardDao().getAllOnce() }
-        }.getOrDefault(emptyList())
-        rows = cards.map { details -> details.toRow() }
+        // Тот же источник и порядок, что у сетки: избранные, недавние, ручной порядок.
+        rows = CardWidgetData.load(context).map { card ->
+            Row(
+                id = card.id,
+                name = card.name,
+                number = numberFor(app, card.id),
+                cover = card.cover,
+                paletteId = card.paletteId
+            )
+        }
     }
 
     private fun CardWithDetails.toRow(): Row {
@@ -123,5 +129,14 @@ class CardListFactory(private val context: Context) : RemoteViewsService.RemoteV
             }
         }.getOrNull()
         return runCatching { container.cardArtRepository.load(suggested, 256) }.getOrNull()
+    }
+
+    /** Хвост номера для строки списка. */
+    private fun numberFor(app: ru.bereza.megakart.MegaKartApp, cardId: String): String {
+        val details = runCatching {
+            kotlinx.coroutines.runBlocking { app.container.database.cardDao().getById(cardId) }
+        }.getOrNull() ?: return "Нет кода"
+        val value = details.primaryBarcode?.rawValue ?: return "Нет кода"
+        return if (value.length <= 4) value else "•••• " + value.takeLast(4)
     }
 }

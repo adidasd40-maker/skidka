@@ -296,6 +296,23 @@
         </receiver>
 
 
+        <receiver
+            android:name=".widget.CardGridWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_grid_description">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_grid" />
+        </receiver>
+
+        <service
+            android:name=".widget.CardGridWidgetService"
+            android:exported="false"
+            android:permission="android.permission.BIND_REMOTEVIEWS" />
+
         <service
             android:name=".widget.CardListWidgetService"
             android:exported="false"

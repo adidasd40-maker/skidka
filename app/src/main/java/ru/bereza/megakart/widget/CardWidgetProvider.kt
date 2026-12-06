@@ -33,7 +33,8 @@ open class CardWidgetProvider : AppWidgetProvider() {
     protected open val onlyFavorites: Boolean = false
 
     /** true — показывать ячейку «Добавить». В избранном она не нужна. */
-    protected open val showAddTile: Boolean = true
+    // Кнопка «Добавить» убрана из основной сетки: добавление — в приложении.
+    protected open val showAddTile: Boolean = false
 
     /** Разметка виджета: обычная сетка или сетка со страницами. */
     protected open val layoutRes: Int = R.layout.widget_cards
@@ -323,6 +324,7 @@ open class CardWidgetProvider : AppWidgetProvider() {
         /** Обновляет данные во всех виджетах после изменения коллекции. */
         fun refreshAll(context: Context) {
         CardListWidgetProvider().refresh(context)
+        CardGridWidgetProvider.refresh(context)
             listOf(CardWidgetProvider::class.java, FavoritesWidgetProvider::class.java)
                 .forEach { provider ->
                     runCatching {
